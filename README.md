@@ -12,7 +12,7 @@
 ---
 
 <p align="center">
-Hoje trabalho com <b>Inteligência Artificial e Automação</b> no Mercado Eletrônico, transformando processos repetitivos em soluções inteligentes.<br>
+Hoje trabalho/estudo com <b>Inteligência Artificial e Automação</b> no Mercado Eletrônico, transformando processos repetitivos em soluções inteligentes.<br>
 Sou <b>Técnica em Desenvolvimento de Sistemas</b>, formada pelo SENAI, e atualmente estou me graduando em <b>Ciência de Dados</b> na UNIVESP. Já atuei como <b>Analista de Dados</b>, do tratamento das informações aos dashboards que apoiam decisões.<br>
 Unindo dados, código e IA, estou construindo uma carreira com foco em <b>AI Engineering</b>.
 </p>
