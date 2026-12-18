@@ -30,6 +30,14 @@ Unindo dados, código e IA, estou construindo uma carreira com foco em <b>AI Eng
   <img src="https://cdn.simpleicons.org/githubcopilot/ff69b4" width="45" title="GitHub Copilot"/>
 </p>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/AI%20Agents-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
+  <img src="https://img.shields.io/badge/RAG-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
+  <img src="https://img.shields.io/badge/LLM-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
+</p>
+
 ### Linguagens e Web
 
 <p align="left">
@@ -64,11 +72,10 @@ Unindo dados, código e IA, estou construindo uma carreira com foco em <b>AI Eng
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws" width="45" title="AWS"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
-  <img src="https://cdn.simpleicons.org/github/ff69b4" width="45" title="GitHub"/>
+  <img src="https://cdn.simpleicons.org/github/ffffff" width="45" title="GitHub"/>
   <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="45" title="GitHub Actions"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" title="VS Code"/>
   <img src="https://cdn.simpleicons.org/vercel/ff69b4" width="45" title="Vercel"/>
-  <img src="https://cdn.simpleicons.org/render/ff69b4" width="45" title="Render"/>
 </p>
 
 ### Testes
