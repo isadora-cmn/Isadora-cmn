@@ -34,7 +34,6 @@ Unindo dados, código e IA, estou construindo uma carreira com foco em <b>AI Eng
   <img src="https://img.shields.io/badge/AI%20Agents-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
   <img src="https://img.shields.io/badge/RAG-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
   <img src="https://img.shields.io/badge/LLM-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
   <img src="https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge&labelColor=000000&color=ff69b4"/>
 </p>
 
